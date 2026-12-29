@@ -77,7 +77,22 @@ Telegram 私聊机器人 [@ccccccccoBot](https://t.me/ccccccccoBot) — 合作�
 
 ## 🙏 致谢
 
-本库内容由本人整理，感谢所有原作者的辛苦付出。
+本库内容由本人整理，各仓库收录的脚本、模块、图标均在对应仓库 README 中逐项署名原作者（带头像与上游链接），感谢所有原作者的辛苦付出。
+## 🙏 致谢（README 徽章与统计图服务）
+
+本页统计图与徽章由以下开源服务生成，感谢原作者：
+
+| 头像 | 作者 | 上游 | 协议 |
+|---|---|---|---|
+| <img src="https://github.com/DenverCoder1.png?size=64" width="32" height="32" alt="DenverCoder1"> | [DenverCoder1](https://github.com/DenverCoder1) | [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)、[github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) | MIT |
+| <img src="https://github.com/anuraghazra.png?size=64" width="32" height="32" alt="anuraghazra"> | [anuraghazra](https://github.com/anuraghazra) | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | MIT |
+| <img src="https://github.com/Ashutosh00710.png?size=64" width="32" height="32" alt="Ashutosh00710"> | [Ashutosh00710](https://github.com/Ashutosh00710) | [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | MIT |
+| <img src="https://github.com/antonkomarev.png?size=64" width="32" height="32" alt="antonkomarev"> | [antonkomarev](https://github.com/antonkomarev) | [github-profile-views-counter](https://github.com/antonkomarev/github-profile-views-counter) | MIT |
+| <img src="https://github.com/tandpfun.png?size=64" width="32" height="32" alt="tandpfun"> | [tandpfun](https://github.com/tandpfun) | [skill-icons](https://github.com/tandpfun/skill-icons) | MIT |
+| <img src="https://github.com/kyechan99.png?size=64" width="32" height="32" alt="kyechan99"> | [kyechan99](https://github.com/kyechan99) | [capsule-render](https://github.com/kyechan99/capsule-render) | MIT |
+| <img src="https://github.com/badges.png?size=64" width="32" height="32" alt="badges"> | [badges](https://github.com/badges) | [shields](https://github.com/badges/shields) | MIT + Apache-2.0 |
+| <img src="https://github.com/Platane.png?size=64" width="32" height="32" alt="Platane"> | [Platane](https://github.com/Platane) | [snk](https://github.com/Platane/snk) | 无协议文件，贡献图生成工具 |
+
 
 ## ⚠️ 免责声明
 
