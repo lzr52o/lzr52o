@@ -77,7 +77,22 @@ Telegram 봇 [@ccccccccoBot](https://t.me/ccccccccoBot) — 협업 및 홍보 �
 
 ## 🙏 감사
 
-이 저장소는 본인이 정리한 것입니다. 모든 원작자의 수고에 감사드립니다.
+이 저장소의 내용은 본인이 정리한 것입니다. 각 저장소에 수록된 스크립트, 모듈, 아이콘은 해당 저장소의 README에 원작자별로 (아바타와 업스트림 링크와 함께) 표기되어 있습니다. 모든 원작자의 수고에 감사드립니다.
+
+## 🙏 감사 (README 배지 및 통계 그래프 서비스)
+
+이 페이지의 통계 그래프와 배지는 다음 오픈 소스 서비스로 생성됩니다. 원작자분들께 감사드립니다:
+
+| 아바타 | 제작자 | 업스트림 | 라이선스 |
+|---|---|---|---|
+| <img src="https://github.com/DenverCoder1.png?size=64" width="32" height="32" alt="DenverCoder1"> | [DenverCoder1](https://github.com/DenverCoder1) | [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg), [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) | MIT |
+| <img src="https://github.com/anuraghazra.png?size=64" width="32" height="32" alt="anuraghazra"> | [anuraghazra](https://github.com/anuraghazra) | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | MIT |
+| <img src="https://github.com/Ashutosh00710.png?size=64" width="32" height="32" alt="Ashutosh00710"> | [Ashutosh00710](https://github.com/Ashutosh00710) | [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | MIT |
+| <img src="https://github.com/antonkomarev.png?size=64" width="32" height="32" alt="antonkomarev"> | [antonkomarev](https://github.com/antonkomarev) | [github-profile-views-counter](https://github.com/antonkomarev/github-profile-views-counter) | MIT |
+| <img src="https://github.com/tandpfun.png?size=64" width="32" height="32" alt="tandpfun"> | [tandpfun](https://github.com/tandpfun) | [skill-icons](https://github.com/tandpfun/skill-icons) | MIT |
+| <img src="https://github.com/kyechan99.png?size=64" width="32" height="32" alt="kyechan99"> | [kyechan99](https://github.com/kyechan99) | [capsule-render](https://github.com/kyechan99/capsule-render) | MIT |
+| <img src="https://github.com/badges.png?size=64" width="32" height="32" alt="badges"> | [badges](https://github.com/badges) | [shields](https://github.com/badges/shields) | MIT + Apache-2.0 |
+| <img src="https://github.com/Platane.png?size=64" width="32" height="32" alt="Platane"> | [Platane](https://github.com/Platane) | [snk](https://github.com/Platane/snk) | 라이선스 파일 없음, 기여 그래프 생성 도구 |
 
 ## ⚠️ 면책 조항
 

@@ -77,7 +77,22 @@ Telegram botu [@ccccccccoBot](https://t.me/ccccccccoBot) — İş birliği ve ta
 
 ## 🙏 Teşekkürler
 
-Bu depo tarafımdan derlenmiştir. Tüm orijinal yazarlara emekleri için teşekkürler.
+Bu deponun içeriği tarafımdan derlenmiştir. Her depoda yer alan komut dosyaları, modüller ve simgeler, ilgili deponun README dosyasında orijinal yazarlarına tek tek (avatarları ve kaynak bağlantılarıyla birlikte) atfedilmektedir. Tüm orijinal yazarlara emekleri için teşekkürler.
+
+## 🙏 Teşekkürler (README Rozet ve İstatistik Grafiği Hizmetleri)
+
+Bu sayfadaki istatistik grafikleri ve rozetler aşağıdaki açık kaynak hizmetler tarafından oluşturulmaktadır. Orijinal yazarlara teşekkürler:
+
+| Avatar | Yazar | Kaynak | Lisans |
+|---|---|---|---|
+| <img src="https://github.com/DenverCoder1.png?size=64" width="32" height="32" alt="DenverCoder1"> | [DenverCoder1](https://github.com/DenverCoder1) | [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg), [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) | MIT |
+| <img src="https://github.com/anuraghazra.png?size=64" width="32" height="32" alt="anuraghazra"> | [anuraghazra](https://github.com/anuraghazra) | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | MIT |
+| <img src="https://github.com/Ashutosh00710.png?size=64" width="32" height="32" alt="Ashutosh00710"> | [Ashutosh00710](https://github.com/Ashutosh00710) | [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | MIT |
+| <img src="https://github.com/antonkomarev.png?size=64" width="32" height="32" alt="antonkomarev"> | [antonkomarev](https://github.com/antonkomarev) | [github-profile-views-counter](https://github.com/antonkomarev/github-profile-views-counter) | MIT |
+| <img src="https://github.com/tandpfun.png?size=64" width="32" height="32" alt="tandpfun"> | [tandpfun](https://github.com/tandpfun) | [skill-icons](https://github.com/tandpfun/skill-icons) | MIT |
+| <img src="https://github.com/kyechan99.png?size=64" width="32" height="32" alt="kyechan99"> | [kyechan99](https://github.com/kyechan99) | [capsule-render](https://github.com/kyechan99/capsule-render) | MIT |
+| <img src="https://github.com/badges.png?size=64" width="32" height="32" alt="badges"> | [badges](https://github.com/badges) | [shields](https://github.com/badges/shields) | MIT + Apache-2.0 |
+| <img src="https://github.com/Platane.png?size=64" width="32" height="32" alt="Platane"> | [Platane](https://github.com/Platane) | [snk](https://github.com/Platane/snk) | Lisans dosyası yok, katkı grafiği oluşturma aracı |
 
 ## ⚠️ Sorumluluk Reddi
 

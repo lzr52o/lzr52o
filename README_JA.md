@@ -77,7 +77,22 @@ Telegram ボット [@ccccccccoBot](https://t.me/ccccccccoBot) — コラボ・�
 
 ## 🙏 謝辞
 
-本リポジトリは本人がまとめたものです。すべての原作者のご尽力に感謝します。
+本リポジトリの内容は本人がまとめたものです。各リポジトリに収録されたスクリプト、モジュール、アイコンは、対応するリポジトリの README で原作者ごとに（アバターと上流リンク付きで）明記しています。すべての原作者のご尽力に感謝します。
+
+## 🙏 謝辞（README バッジと統計グラフのサービス）
+
+このページの統計グラフとバッジは、以下のオープンソースサービスによって生成されています。原作者の皆様に感謝します：
+
+| アバター | 作者 | 上流 | ライセンス |
+|---|---|---|---|
+| <img src="https://github.com/DenverCoder1.png?size=64" width="32" height="32" alt="DenverCoder1"> | [DenverCoder1](https://github.com/DenverCoder1) | [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)、[github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) | MIT |
+| <img src="https://github.com/anuraghazra.png?size=64" width="32" height="32" alt="anuraghazra"> | [anuraghazra](https://github.com/anuraghazra) | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | MIT |
+| <img src="https://github.com/Ashutosh00710.png?size=64" width="32" height="32" alt="Ashutosh00710"> | [Ashutosh00710](https://github.com/Ashutosh00710) | [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | MIT |
+| <img src="https://github.com/antonkomarev.png?size=64" width="32" height="32" alt="antonkomarev"> | [antonkomarev](https://github.com/antonkomarev) | [github-profile-views-counter](https://github.com/antonkomarev/github-profile-views-counter) | MIT |
+| <img src="https://github.com/tandpfun.png?size=64" width="32" height="32" alt="tandpfun"> | [tandpfun](https://github.com/tandpfun) | [skill-icons](https://github.com/tandpfun/skill-icons) | MIT |
+| <img src="https://github.com/kyechan99.png?size=64" width="32" height="32" alt="kyechan99"> | [kyechan99](https://github.com/kyechan99) | [capsule-render](https://github.com/kyechan99/capsule-render) | MIT |
+| <img src="https://github.com/badges.png?size=64" width="32" height="32" alt="badges"> | [badges](https://github.com/badges) | [shields](https://github.com/badges/shields) | MIT + Apache-2.0 |
+| <img src="https://github.com/Platane.png?size=64" width="32" height="32" alt="Platane"> | [Platane](https://github.com/Platane) | [snk](https://github.com/Platane/snk) | ライセンスファイルなし、コントリビューショングラフ生成ツール |
 
 ## ⚠️ 免責事項
 
